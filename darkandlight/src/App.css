@@ -1,0 +1,49 @@
+/* Variables for light theme */
+:root {
+  --bg-color: #f9f9f9;
+  --text-color: #121212;
+  --btn-bg: #121212;
+  --btn-text: #ffffff;
+}
+
+/* Dark theme override */
+[data-theme='dark'] {
+  --bg-color: #121212;
+  --text-color: #f9f9f9;
+  --btn-bg: #f9f9f9;
+  --btn-text: #121212;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 2rem;
+}
+
+button {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  padding: 10px 20px;
+  margin-top: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
